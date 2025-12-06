@@ -1,0 +1,4 @@
+import multiprocessing
+
+bind = '0.0.0.0:8005'
+workers = 2
