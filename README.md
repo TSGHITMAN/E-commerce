@@ -692,30 +692,6 @@ python manage.py migrate --fake account zero
 python manage.py migrate account
 ```
 
----
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📝 License
-
-This project is licensed under the MIT License.
-
----
-
-## 👥 Authors
-
-- **Your Name** - *Initial work*
-
----
-
 ## 🙏 Acknowledgments
 
 - Django & Django REST Framework documentation
@@ -724,12 +700,3 @@ This project is licensed under the MIT License.
 
 ---
 
-## 📧 Support
-
-For issues and questions:
-- Create an issue on GitHub
-- Email: support@yourdomain.com
-
----
-
-**Happy Coding! 🎉**
